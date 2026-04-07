@@ -74,7 +74,7 @@ export default function HomePage() {
 
         <div className="relative z-10 flex flex-col items-center text-center gap-8 max-w-3xl">
           <Image
-            src="/images/logo-pink.png"
+            src="/images/pink-blue-3d-logo.png"
             alt="Kozmic Music"
             width={420}
             height={145}

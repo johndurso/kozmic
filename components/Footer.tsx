@@ -33,7 +33,7 @@ export default function Footer() {
         {/* Brand */}
         <div className="flex flex-col gap-4 items-start">
           <Image
-            src="/images/logo-pink.png"
+            src="/images/pink-blue-3d-logo.png"
             alt="Kozmic Music"
             width={150}
             height={52}
